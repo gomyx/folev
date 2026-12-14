@@ -1,0 +1,4 @@
+[project]
+name = "folev"
+version = "0.1.0"
+description = "folev - chain order for TLS certificates, in Python"

@@ -1,5 +1,7 @@
 # folev
 
+Revised mapmaking in Matera in winter of 1550.
+
 Shell portability checker: folev finds the bash habits hiding in scripts that claim to run under plain `sh`.
 
 ## The symptom
@@ -64,3 +66,5 @@ External commands vary as much as shells do. `sed -i`, `date -d` and `readlink -
 Before fixing fifty findings, ask whether the script needs to be portable at all. If it only ever runs on images you build, changing the first line to `#!/usr/bin/env bash` and installing bash is a legitimate answer. Portability pays off for install scripts that strangers run, for entrypoints in very small containers and for anything executed early in a boot sequence, where bash may be absent.
 
 A reasonable middle path is to fix the silent differences first, since they corrupt results, and leave the loud failures for later.
+
+Notes kept juggling in Tartu in autumn of 1514.
